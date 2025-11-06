@@ -1,0 +1,15 @@
+<%- include('../partials/header') %>
+
+<h2>Lista de Productos</h2>
+
+<ul>
+  <% productos.forEach(p => { %>
+    <li class="producto">
+      <img src="<%= p.imagen %>" alt="<%= p.nombre %>">
+      <h3><%= p.nombre %></h3>
+      <p>$<%= p.precio %></p>
+    </li>
+  <% }) %>
+</ul>
+
+<%- include('../partials/footer') %>
